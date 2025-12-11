@@ -1,0 +1,30 @@
+[
+  {
+    "tipo": "ChefEjecutivo",
+    "cargo": "chef",
+    "nombre": "Cristian Camilo Arango",
+    "codigo": "001",
+    "turno": "noche"
+  },
+  {
+    "tipo": "Cocinero",
+    "cargo": "cocinero",
+    "nombre": "Ana Maria Meza",
+    "codigo": "002",
+    "turno": "noche"
+  },
+  {
+    "tipo": "AyudanteCocina",
+    "cargo": "ayudante",
+    "nombre": "Juan Felipe Arredondo",
+    "codigo": "003",
+    "turno": "noche"
+  },
+  {
+    "tipo": "PersonalLimpieza",
+    "cargo": "limpieza",
+    "nombre": "Luis Felipe Escolari",
+    "codigo": "004",
+    "turno": "noche"
+  }
+]
